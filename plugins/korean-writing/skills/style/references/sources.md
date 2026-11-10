@@ -3,7 +3,7 @@
 ## im-not-ai
 
 - 저장소: https://github.com/epoko77-ai/im-not-ai
-- 검토한 커밋: `2f3d943d08056b612a92e12bfb72ea94dd2acd18`
+- 최초 참고한 커밋: `2f3d943d08056b612a92e12bfb72ea94dd2acd18`
 - 문체 규칙: https://github.com/epoko77-ai/im-not-ai/blob/2f3d943d08056b612a92e12bfb72ea94dd2acd18/skills/humanize-korean/references/quick-rules.md
 - Codex 실행 계약: https://github.com/epoko77-ai/im-not-ai/blob/2f3d943d08056b612a92e12bfb72ea94dd2acd18/codex/skills/humanize-korean/SKILL.md
 - 라이선스: MIT, Copyright (c) 2026 epoko77-ai. 고지는 [upstream-license.txt](upstream-license.txt)에 보관한다.
@@ -19,6 +19,17 @@
 원본의 패턴별 빈도 임계값·등급·변경률 게이트·다중 에이전트·결과 파일 생성은 포함하지
 않는다. 이를 전역 답변마다 적용하면 문서를 지나치게 고치거나 불필요한 실행 절차를
 만들 수 있기 때문이다. 정밀 윤문은 원본 스킬을 별도로 설치해 명시적으로 요청할 수 있다.
+
+### 2026-11-10 변경 검토
+
+- 최근 검토한 원본 `main` 커밋: `b37e0206d31fffd9149bf57168d4d62eb2086bee` (2026-10-12).
+- [최초 참고 커밋 이후 변경 비교](https://github.com/epoko77-ai/im-not-ai/compare/2f3d943d08056b612a92e12bfb72ea94dd2acd18...b37e0206d31fffd9149bf57168d4d62eb2086bee).
+- [PR #166](https://github.com/epoko77-ai/im-not-ai/pull/166)의 실행 지침 정합성 수정을 참고해
+  목적 표현(`~을 위해/위한`)의 기본 보존과 양면 평가·신중한 입장의 보존을 명시했다.
+
+접속사를 문맥에 따라 줄이고 논리 관계를 보존하는 원칙은 기존 지침을 유지했다. 원본의
+교정 횟수·삭제 비율은 도입하지 않았다. 이번 반영은 지침 대조에 따른 보강이며, 실제 윤문
+품질의 향상 정도를 별도로 측정한 결과는 아니다.
 
 ## Codex 설정
 
